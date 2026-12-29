@@ -30,8 +30,8 @@ In **9+ years** I've taken software platforms from requirements to production in
 
 ## 💼 Work in private repositories
 
-- **Zonitel**: multi-tenant cloud PBX and customer engagement platform. Technical lead since 2020. React, Angular, FastAPI, Go, AWS
-- **Sway Power Consulting**: telecom platform, medical CRM, and a Flutter softphone published for iOS and Android. Laravel, Spring, FreeSWITCH
+- **[Zonitel](https://zonitel.com)**: multi-tenant cloud PBX and customer engagement platform. Technical lead since 2020. Symfony, Angular, FastAPI, Go, AWS
+- **[Sway Power Consulting](https://www.swaypc.com/)**: telecom platform, medical CRM, and a Flutter softphone published for iOS and Android. Laravel, Spring, FreeSWITCH
 - **La Subasta Cubana**: car auctions with search across 500,000+ vehicles, bidding and deposits
 - **Vixi Group**: frontend architecture for a cryptocurrency exchange. Angular, TypeScript
 
