@@ -30,10 +30,13 @@ In **9+ years** I've taken software platforms from requirements to production in
 
 ## 💼 Work in private repositories
 
-- **[Zonitel](https://zonitel.com)**: multi-tenant cloud PBX and customer engagement platform. Technical lead since 2020. Symfony, Angular, FastAPI, Go, AWS
+- **[Zonitel](https://zonitel.com/)**: multi-tenant cloud PBX and customer engagement platform. Technical lead since 2020. Symfony, Angular, FastAPI, Go, AWS
 - **[Sway Power Consulting](https://www.swaypc.com/)**: telecom platform, medical CRM, and a Flutter softphone published for iOS and Android. Laravel, Spring, FreeSWITCH
-- **La Subasta Cubana**: car auctions with search across 500,000+ vehicles, bidding and deposits
+- **[La Subasta Cubana](https://lasubastacubana.com/)**: car auctions with search across 500,000+ vehicles, bidding and deposits
 - **Vixi Group**: frontend architecture for a cryptocurrency exchange. Angular, TypeScript
+- **[Qualud](https://www.qualud.com/)**: web applications for a digital health agency in Barcelona, including Laia, a maternal mental health platform. Symfony, Angular
+- **CoshinLogic**: flight reservation services for private airlines, and online sales of hotel stays and airline tickets built on Sylius. Symfony, API Platform, React Native, Android
+- **[ProcellPOS](https://procellpos.com/)**: point of sale, inventory and online repair quotes for phone repair shops with one or many locations. Developer from 2017 to 2020, including the Authorize.net payments integration
 
 ## 🛠️ Tech stack
 
